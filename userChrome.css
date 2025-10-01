@@ -1,4 +1,44 @@
 /* github.com/touhidulshawan/userChrome */
+/* theme based on gruvbox dark hard */
+:root {
+  --toolbar-bgcolor: #282828!important;
+  --toolbar-color: #ebdbb2 !important;
+  --tab-selected-bgcolor: #1d2021!important;
+  --tab-text-color: #ebdbb2 !important;
+  --tab-hover-background: #32302f !important;
+  --tab-hover-color: #fabd2f !important;
+  --urlbar-bg: #282828!important;
+  --urlbar-color: #ebdbb2 !important;
+  --sidebar-bg: #282828!important;
+  --sidebar-color: #ebdbb2 !important;
+}
+
+#nav-bar {
+  background-color: var(--toolbar-bgcolor) !important;
+  color: var(--toolbar-color) !important;
+}
+
+#TabsToolbar {
+  background-color: #282828!important;
+  color: #ebdbb2 !important;
+}
+
+.tab-background[selected="true"] {
+  background: var(--tab-selected-bgcolor) !important;
+}
+
+.tab-label[selected="true"] {
+  color: #fabd2f !important;
+}
+
+#urlbar,
+#searchbar {
+  background: var(--urlbar-bg) !important;
+  color: var(--urlbar-color) !important;
+  border: 1px solid #32302f !important;
+}
+
+/* ------------------------------------------------ */
 
 /* hides the native tabs */
 #tabbrowser-tabs {

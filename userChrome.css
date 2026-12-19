@@ -1,5 +1,3 @@
-/* github.com/touhidulshawan/userChrome */
-/* theme based on gruvbox dark hard */
 :root {
   --toolbar-bgcolor: #282828!important;
   --toolbar-color: #ebdbb2 !important;
@@ -11,6 +9,20 @@
   --urlbar-color: #ebdbb2 !important;
   --sidebar-bg: #282828!important;
   --sidebar-color: #ebdbb2 !important;
+  --border-radius-small: 0px !important;
+  --border-radius-medium: 0px !important;
+  --border-radius-large: 0px !important;
+  --border-radius-xlarge: 0px !important;
+  --panel-border-radius: 0px !important;
+  --panel-menuitem-border-radius: 0px !important;
+}
+.tab-background,
+.tab-stack,
+.tab-content,
+#navigator-toolbox,
+#TabsToolbar,
+#nav-bar {
+  border-radius: 0 !important;
 }
 
 #nav-bar {
